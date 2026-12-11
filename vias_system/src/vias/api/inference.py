@@ -13,7 +13,7 @@ from .deps import get_explain_service, get_inference_service
 router = APIRouter(prefix="/api/inference", tags=["inference"])
 
 
-@router.post("/bayes", response_model=InferenceResponse, summary="层次贝叶斯身份推理")
+@router.post("/bayes", response_model=InferenceResponse, summary="属性层加权贝叶斯推断")
 def bayes(body: BayesRequest,
           service: InferenceService = Depends(get_inference_service)):
     return service.run(body.case_id, attribute=body.attribute,

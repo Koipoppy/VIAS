@@ -50,7 +50,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         version=settings.version,
         description=(
             "VIAS 虚实融合身份推断完全体 API：证据接入、可信度评估、"
-            "层次贝叶斯推断、冲突处理、可解释溯源。"
+            "属性层加权贝叶斯推断、冲突处理、可解释溯源。"
         ),
         docs_url="/docs",
         redoc_url="/redoc",

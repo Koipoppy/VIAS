@@ -1,5 +1,9 @@
 # -*- coding: utf-8 -*-
-"""Hierarchical weighted-Bayes inference service."""
+"""Attribute-level weighted log-opinion-pool inference service.
+
+The service combines per-evidence attribute posteriors; it is not a full
+generative three-layer hierarchical Bayes model.
+"""
 from __future__ import annotations
 
 from ..core.fusion import AGE_BUCKETS, GENDERS, weighted_fuse
